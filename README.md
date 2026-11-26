@@ -1,80 +1,85 @@
+<div align="center">
+
 # Eric Kambire
 
-```
-    _    ___   __  __     ____        _ _     _                 
-   / \  |_ _| |  \/  |   | __ ) _   _(_) | __| | ___ _ __      
-  / _ \  | |  | |\/| |   |  _ \| | | | | |/ _` |/ _ \ '__|     
- / ___ \ | |  | |  | |   | |_) | |_| | | | (_| |  __/ |        
-/_/   \_\___| |_|  |_|   |____/ \__,_|_|_|\__,_|\___|_|        
+### AI/ML Researcher · Agent Systems · Quantitative Builder
 
-AI / ML Researcher  |  Agent Systems  |  Quantitative Thinking  |  Founder
-```
+*Turning ideas in machine learning into useful, reliable products.*
 
-I build intelligent systems at the intersection of machine learning, deep learning,
-and real-world products.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Eric-Kambire)
+[![Open to collaboration](https://img.shields.io/badge/Open_to-collaboration-2ea44f?style=flat)](https://github.com/Eric-Kambire)
 
-My interests include:
+</div>
 
-- Agentic systems and AI orchestration
-- Speech, computer vision, and prediction
-- Quantitative research, modelling, and experimentation
-- MLOps, explainability, and reliable deployment
-- Building products from research ideas
+---
 
-I am open to research collaborations, technical partnerships, startup conversations,
-and ambitious hackathon teams. If you are building something meaningful, reach out
-through GitHub.
+## About
+
+I build intelligent systems across machine learning, deep learning, and applied research.
+
+My current focus is the space between **research and product**:
+
+- Agentic systems that reason, use tools, and retain context
+- Speech, computer vision, and predictive modelling
+- Quantitative experimentation and decision systems
+- Explainable, reproducible, and deployable ML
+- Products built from real technical problems
+
+I am open to research collaborations, startup conversations, technical partnerships,
+and ambitious hackathon teams.
 
 ## Selected work
 
-| Project | Focus |
+| Project | What it explores |
 | --- | --- |
 | [RecrutAi](https://github.com/Eric-Kambire/RecrutAi) | AI-assisted recruitment and matching |
 | [OCR Model Selection Lab](https://github.com/Eric-Kambire/ocr-model-selection-lab) | Comparing OCR approaches through experiments |
 | [Heart Failure Prediction](https://github.com/Eric-Kambire/heart-failure-prediction) | Applied predictive modelling |
-| [Computer Vision](https://github.com/Eric-Kambire/Computer-Vision) | Vision experiments and prototypes |
-| [Agent-AI](https://github.com/Eric-Kambire/Agent-AI) | Agentic AI exploration |
+| [Agent-AI](https://github.com/Eric-Kambire/Agent-AI) | Agentic AI systems and orchestration |
 | [MemoryMesh](https://github.com/Eric-Kambire/MemoryMesh) | Memory and context for intelligent systems |
-| [Forex Project](https://github.com/Eric-Kambire/Forex-Project) | Quantitative and financial modelling exploration |
-| [AI/ML in Cybersecurity](https://github.com/Eric-Kambire/AI-ML-in-Cybersecurity) | Machine learning applied to security |
+| [Computer Vision](https://github.com/Eric-Kambire/Computer-Vision) | Vision experiments and prototypes |
+| [Forex Project](https://github.com/Eric-Kambire/Forex-Project) | Quantitative and financial modelling |
+| [AI/ML in Cybersecurity](https://github.com/Eric-Kambire/AI-ML-in-Cybersecurity) | Applied machine learning for security |
 
-## Research mindset
-
-I care about more than making a model run. I try to understand:
-
-- What problem is being solved?
-- What is the right baseline?
-- Which metric actually matters?
-- Where does the model fail?
-- Can the system be reproduced and deployed?
-- Does the result create useful value?
-
-## Technical toolkit
+## Research principles
 
 ```text
-Languages       Python, JavaScript, Bash, PowerShell
-ML / AI         PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, SciPy
-Specialties     Deep Learning, Computer Vision, Speech, NLP, Agents
-Engineering     Git, APIs, Flask, Streamlit, Docker, MLOps
-Data            Experimentation, model evaluation, visualisation, SQL
+  Understand the problem.
+  Establish a baseline.
+  Measure what matters.
+  Study failure modes.
+  Make the result reproducible.
+  Ship only what creates value.
 ```
 
-## What I am building toward
+## Stack
 
-A portfolio of reliable AI systems that combine strong research foundations
-with practical product thinking.
+<div align="center">
+
+```text
+Python · PyTorch · TensorFlow · scikit-learn · NumPy · Pandas
+Computer Vision · Speech · NLP · Agents · MLOps · Experimentation
+Flask · Streamlit · Git · APIs · SQL · Docker
+```
+
+</div>
+
+## Building toward
+
+A portfolio of reliable AI systems with strong research foundations
+and practical product thinking.
 
 I am especially interested in:
 
-- Intelligent agents that can reason, use tools, and retain context
-- Speech and vision systems for real-world environments
+- Intelligent agents with memory and tool use
+- Speech and vision for real-world environments
 - Predictive systems with transparent evaluation
-- Quantitative methods for decision-making
-- Products that turn technical research into useful services
+- Quantitative methods for better decisions
+- Turning technical research into useful products
 
 ## Collaboration
 
-Looking for:
+I welcome:
 
 - Research collaborators
 - AI/ML engineers
@@ -83,13 +88,15 @@ Looking for:
 - Hackathon teammates
 - Open-source contributors
 
-If you have a serious idea, an interesting dataset, or a difficult technical
-problem, open an issue or start a discussion in one of my repositories.
+Have an interesting idea, dataset, or technical problem? Open an issue or start a
+discussion in one of my repositories.
 
 ---
 
+<div align="center">
+
 ```
-Build carefully.
-Measure honestly.
-Ship what matters.
+Build carefully.  Measure honestly.  Ship what matters.
 ```
+
+</div>
