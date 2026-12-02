@@ -37,6 +37,11 @@ quantitative ML       modelling, evaluation, decision systems
 startup experiments   turning technical ideas into products
 ~~~
 
+### Daily research quote
+
+<!-- daily-profile-quote:start -->
+<!-- daily-profile-quote:end -->
+
 ### selected repositories
 
 <table>

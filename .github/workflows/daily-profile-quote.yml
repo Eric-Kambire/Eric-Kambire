@@ -1,0 +1,38 @@
+name: Daily profile quote
+
+on:
+  schedule:
+    - cron: "23 9 * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-profile-quote
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Rotate the quote
+        env:
+          TZ: Europe/Paris
+        run: |
+          set -euo pipefail
+          day=$(date +%F)
+          python3 .github/update_profile_quote.py "$day"
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name "Eric-Kambire"
+          git config user.email "202655199+Eric-Kambire@users.noreply.github.com"
+          git add -- README.md
+          git commit -m "Update daily profile quote ($day)"
+          git push origin HEAD:main
