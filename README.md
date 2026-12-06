@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> The best debugging question is often what changed.
+> A good baseline gives every improvement something to stand on.
 
-*Automatically updated for 2026-12-05.*
+*Automatically updated for 2026-12-06.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
