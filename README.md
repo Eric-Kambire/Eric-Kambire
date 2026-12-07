@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> A good baseline gives every improvement something to stand on.
+> Make the experiment easy to rerun before making it bigger.
 
-*Automatically updated for 2026-12-06.*
+*Automatically updated for 2026-12-07.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
