@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Make the experiment easy to rerun before making it bigger.
+> A clear error analysis is worth a dozen extra runs.
 
-*Automatically updated for 2026-12-07.*
+*Automatically updated for 2026-12-08.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
