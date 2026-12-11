@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Good tools make the next experiment cheaper.
+> A simple model can teach you where a complex model should look.
 
-*Automatically updated for 2026-12-10.*
+*Automatically updated for 2026-12-11.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
