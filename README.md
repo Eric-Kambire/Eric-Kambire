@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> A simple model can teach you where a complex model should look.
+> Measure the failure cases you would least like to demo.
 
-*Automatically updated for 2026-12-11.*
+*Automatically updated for 2026-12-12.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
