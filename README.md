@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Start with the decision the system needs to support.
+> A model is only as useful as the question its evaluation answers.
 
-*Automatically updated for 2026-12-15.*
+*Automatically updated for 2026-12-16.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
