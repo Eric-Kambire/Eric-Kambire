@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> A model is only as useful as the question its evaluation answers.
+> A short, reproducible example can make a difficult result easier to trust.
 
-*Automatically updated for 2026-12-16.*
+*Automatically updated for 2026-12-17.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
