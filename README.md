@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> A short, reproducible example can make a difficult result easier to trust.
+> Give uncertainty a place in the report.
 
-*Automatically updated for 2026-12-17.*
+*Automatically updated for 2026-12-18.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
