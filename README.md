@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> A clear error analysis is worth a dozen extra runs.
+> Let the data challenge the question before it answers it.
 
-*Automatically updated for 2026-12-22.*
+*Automatically updated for 2026-12-23.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
