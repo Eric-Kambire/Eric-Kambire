@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Let the data challenge the question before it answers it.
+> Good tools make the next experiment cheaper.
 
-*Automatically updated for 2026-12-23.*
+*Automatically updated for 2026-12-24.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
