@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Measure the failure cases you would least like to demo.
+> The most useful result is often the one you can explain in one figure.
 
-*Automatically updated for 2026-12-26.*
+*Automatically updated for 2026-12-27.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
