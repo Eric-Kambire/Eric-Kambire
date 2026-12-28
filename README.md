@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> The most useful result is often the one you can explain in one figure.
+> Change one assumption at a time and write down what moved.
 
-*Automatically updated for 2026-12-27.*
+*Automatically updated for 2026-12-28.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
