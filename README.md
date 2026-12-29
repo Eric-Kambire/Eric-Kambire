@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Change one assumption at a time and write down what moved.
+> Start with the decision the system needs to support.
 
-*Automatically updated for 2026-12-28.*
+*Automatically updated for 2026-12-29.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
