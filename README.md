@@ -40,9 +40,9 @@ startup experiments   turning technical ideas into products
 ### Daily research quote
 
 <!-- daily-profile-quote:start -->
-> Give uncertainty a place in the report.
+> The best debugging question is often what changed.
 
-*Automatically updated for 2027-01-01.*
+*Automatically updated for 2027-01-02.*
 <!-- daily-profile-quote:end -->
 
 ### selected repositories
